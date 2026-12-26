@@ -238,9 +238,8 @@ function Contact() {
     {/* Heading */}
     <h1 className="max-w-4xl text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
       Let’s discuss your industrial supply{" "}
-      <span className="relative inline-block text-[#f4511e]">
+      <span className="inline-block text-[#f4511e]">
         requirements.
-        <span className="absolute -bottom-2 left-0 h-1 w-16 rounded-full bg-[#f4511e]/70 md:w-24" />
       </span>
     </h1>
 

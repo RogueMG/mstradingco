@@ -104,9 +104,8 @@ function Brands() {
         Trusted brands for
         <br />
         demanding{" "}
-        <span className="relative inline-block text-[#f4511e]">
+        <span className="inline-block text-[#f4511e]">
           workplaces.
-          <span className="absolute -bottom-2 left-0 h-1 w-16 rounded-full bg-[#f4511e]/70 md:w-24" />
         </span>
       </h1>
 

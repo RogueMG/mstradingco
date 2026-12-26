@@ -191,9 +191,8 @@ function Products({ path }: { path: string }) {
         Safety products
         <br />
         built for{" "}
-        <span className="relative inline-block text-[#f4511e]">
+        <span className="inline-block text-[#f4511e]">
           demanding work.
-          <span className="absolute -bottom-2 left-0 h-1 w-20 rounded-full bg-[#f4511e]/70 md:-bottom-3 md:w-28" />
         </span>
       </motion.h1>
 

@@ -131,9 +131,8 @@ function About() {
 
       <h1 className="max-w-4xl text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
         Supplying the essentials that help workplaces{" "}
-        <span className="relative inline-block text-orange-500">
+        <span className="inline-block text-orange-500">
           work safely.
-          <span className="absolute -bottom-2 left-0 h-1 w-20 rounded-full bg-orange-500/70" />
         </span>
       </h1>
 
